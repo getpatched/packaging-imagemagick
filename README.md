@@ -2,6 +2,8 @@
 
 This public repository contains target-specific ImageMagick backport recipes for Debian 13 Trixie amd64. It pins the exact ImageMagick source from Debian's 2026-10-30 security snapshot and does not publish binaries.
 
+[Package CI](.github/workflows/package-ci.yml) runs on pushes to `getpatched/debian-trixie` and builds the targets pinned at the pushed branch tip. These checks use a temporary signed APT repository.
+
 ## Debian Trixie security update
 
 Debian Trixie directly supplies both fixes tracked here. Debian fixed CVE-2026-116159 in `8:7.1.1.43+dfsg1-1+deb13u14` and CVE-2026-119124 in `8:7.1.1.43+dfsg1-1+deb13u15`. Use Debian's signed security repository for `+deb13u15` or newer. [Debian CVE record](https://security-tracker.debian.org/tracker/CVE-2026-116159) · [Debian security advisory](https://security-tracker.debian.org/tracker/DSA-6698-1)
